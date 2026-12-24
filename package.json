@@ -53,18 +53,18 @@
   },
   "homepage": "https://github.com/JoshuaRamirez/AppBus#readme",
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.5",
+    "@arethetypeswrong/cli": "^0.18.6",
     "@eslint/js": "^10.0.1",
     "@types/chai": "^5.2.2",
     "@types/mocha": "^10.0.1",
-    "@types/node": "^22.0.0",
+    "@types/node": "^26.6.12",
     "c8": "^12.0.0",
-    "chai": "^5.2.0",
-    "eslint": "^10.9.1",
-    "mocha": "^12.0.0",
-    "publint": "^0.3.24",
-    "typescript": "^5.4.5",
-    "typescript-eslint": "^8.69.0"
+    "chai": "^6.3.0",
+    "eslint": "^10.17.0",
+    "mocha": "^12.0.3",
+    "publint": "^0.3.25",
+    "typescript": "^7.1.2",
+    "typescript-eslint": "^8.76.0"
   },
   "exports": {
     ".": {
